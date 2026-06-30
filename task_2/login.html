@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+        }
+
+        .container{
+            width:400px;
+            margin:80px auto;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+
+        h2{
+            text-align:center;
+        }
+
+        input{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            box-sizing:border-box;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:rgb(1,190,190);
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        a{
+            text-decoration:none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Login</h2>
+
+    <input type="email" id="email" placeholder="Enter Email">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="loginUser()">Login</button>
+
+    <p>
+        Don't have an account?
+        <a href="register.html">Register</a>
+    </p>
+
+</div>
+
+<script>
+
+function loginUser(){
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    let userData = localStorage.getItem(email);
+
+    if(userData == null){
+        alert("User Not Found");
+        return;
+    }
+
+    let user = JSON.parse(userData);
+
+    if(user.password === password){
+
+        localStorage.setItem("currentUser", user.name);
+
+        alert("Login Successful");
+
+        window.location.href = "index.html";
+
+    }else{
+
+        alert("Wrong Password");
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

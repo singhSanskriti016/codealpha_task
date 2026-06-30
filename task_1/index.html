@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SyncUp</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+<h2>SyncUp</h2>
+</div>
+
+<div class="searchBox">
+<input type="text" id="searchInput" placeholder="Search">
+</div>
+
+<div class="navIcons">
+
+<i class="fa-solid fa-house"></i>
+
+<i class="fa-solid fa-compass"></i>
+
+<i class="fa-solid fa-bell"></i>
+<span class="notification">3</span>
+<i class="fa-solid fa-message"></i>
+
+<img src="https://i.pravatar.cc/40" alt="">
+
+<button id="logoutBtn">Logout</button>
+
+</div>
+
+</nav>
+<div class="story">
+    <img src="https://i.pravatar.cc/70?img=5">
+    <p>You</p>
+</div>
+
+<div class="stories">
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=10">
+        <p>You</p>
+    </div>
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=11">
+        <p>Rahul</p>
+    </div>
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=12">
+        <p>Priya</p>
+    </div>
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=13">
+        <p>Prince</p>
+    </div>
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=14">
+        <p>Chhavi</p>
+    </div>
+
+    <div class="story">
+        <img src="https://i.pravatar.cc/70?img=15">
+        <p>Sourabh</p>
+    </div>
+
+</div>
+<!-- Main Layout -->
+
+<div class="container">
+
+<!-- Left Sidebar -->
+
+<div class="left">
+
+<div class="profileCard">
+
+<img src="https://i.pravatar.cc/100" alt="">
+
+<h3>Singh_sanskriti</h3>
+
+<p>Web Developer</p>
+
+<div class="stats">
+
+<div>
+<h4>120</h4>
+<span>Posts</span>
+</div>
+
+<div>
+<h4>988</h4>
+<span>Followers</span>
+</div>
+
+<div>
+<h4>320</h4>
+<span>Following</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Feed -->
+
+<div class="center">
+
+<div class="createPost">
+
+<textarea
+placeholder="What's on your mind?">
+</textarea>
+
+<button>
+Post
+</button>
+
+</div>
+
+<!-- Post 1 -->
+
+<div class="post">
+
+<div class="postTop">
+
+<img src="https://i.pravatar.cc/50?img=1">
+
+<div>
+
+<h4>Rahul Sharma</h4>
+
+<p>2 hours ago</p>
+
+</div>
+
+</div>
+
+<p class="postText">
+
+Just completed my new Full Stack Project 🚀
+
+</p>
+
+<div class="postActions">
+
+<span class="likeBtn">
+❤️ <span class="count">245</span>
+</span>
+
+<span class="commentBtn">
+💬 Comment
+</span>
+
+<span class="shareBtn">
+🔄 Share
+</span>
+
+<span class="saveBtn">
+🔖 Save
+</span>
+
+</div>
+
+</div>
+
+<!-- Post 2 -->
+
+<div class="post">
+
+<div class="postTop">
+
+<img src="https://i.pravatar.cc/50?img=2">
+
+<div>
+
+<h4>Priya Singh</h4>
+
+<p>5 hours ago</p>
+
+</div>
+
+</div>
+
+<p class="postText">
+
+Preparing for placements. Consistency is everything 🔥
+
+</p>
+
+<div class="postActions">
+
+<span class="likeBtn">
+❤️ <span class="count">180</span>
+</span>
+
+<span class="commentBtn">
+💬 Comment
+</span>
+
+<span>
+🔄 Share
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Right Sidebar -->
+
+<div class="right">
+
+<div class="trendCard">
+
+<h3>Trending</h3>
+
+<p>#WebDevelopment</p>
+
+<p>#AI/ML</p>
+
+<p>#JavaScript</p>
+
+<p>#NodeJS</p>
+
+<p>#DSA</p>
+
+</div>
+
+<div class="suggestionCard">
+
+<h3>Suggested Connections</h3>
+
+<p>👤 Prince</p>
+
+<p>👤 Priya Yadav</p>
+
+<p>👤 Sourabh Yadav</p>
+
+<p>👤Chhavi Saxena</p>
+
+<p>👤Priyanka</p>
+
+</div>
+
+</div>
+
+</div>
+<div id="profilePopup" class="profilePopup">
+
+    <div class="popupContent">
+
+        <h2>Profile</h2>
+
+        <p>
+<strong>Username:</strong>
+<span id="usernameText">Singh_sanskriti</span>
+</p>
+
+        <p><strong>Posts:</strong> 120</p>
+
+        <p><strong>Followers:</strong> 988</p>
+
+        <p><strong>Following:</strong> 320</p>
+<button id="editProfileBtn">
+Edit Profile
+</button>
+        <button id="closePopup">Close</button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
